@@ -1,26 +1,55 @@
-# Виртуальное окружение
+# ===== Виртуальное окружение =====
 venv/
+.venv/
 ENV/
 env/
+*.egg-info/
+dist/
+build/
 
-# Кэш компиляции Python (создается при запусках unittest)
+# ===== Кэш компиляции Python =====
 **/__pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.py[cod]
 
-# Локальные системные файлы операционных систем
+# ===== Тесты и покрытие =====
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# ===== Локальные системные файлы ОС =====
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# PyCharm / IntelliJ
+# ===== PyCharm / IntelliJ / VS Code =====
 .idea/
 *.iml
+.vscode/
 
-# Логи
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Логи =====
 logs/
 Logs/
 *.log
 
-# Вложенная копия проекта (на всякий случай)
+# ===== Переменные окружения / секреты =====
+.env
+.env.*
+!.env.example
+
+# ===== Вложенная копия проекта =====
 PTPM-VKI/
+
+# ===== Временные файлы =====
+*.tmp
+*.bak
+*.swp
+*~
