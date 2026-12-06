@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пикабу — тестовый слепок</title>
+</head>
+<body>
+    <div class="comment" data-id="101">
+        <span class="author">Алексей</span>
+        <div class="text">Привет, это <b>первый</b> комментарий!</div>
+    </div>
+    <div class="comment" data-id="102">
+        <span class="author">Мария</span>
+        <div class="text">Согласна с предыдущим оратором. <i>Полностью</i>.</div>
+    </div>
+    <div class="comment" data-id="103">
+        <span class="author">Иван</span>
+        <div class="text">А я просто мимо проходил.</div>
+    </div>
+    <div class="comment" data-id="104">
+        <span class="author">Ольга</span>
+        <div class="text">Кто-нибудь знает, как починить <code>venv</code>?</div>
+    </div>
+    <div class="comment" data-id="105">
+        <span class="author">Дмитрий</span>
+        <div class="text">У меня <a href="#">та же проблема</a>, помогите!</div>
+    </div>
+    <div class="comment" data-id="106">
+        <span class="author">Екатерина</span>
+        <div class="text">Просто переустановите Python.</div>
+    </div>
+    <div class="comment" data-id="107">
+        <span class="author">Сергей</span>
+        <div class="text">А лучше <strong>удалить</strong> и забыть.</div>
+    </div>
+    <div class="comment" data-id="108">
+        <span class="author">Анна</span>
+        <div class="text">Спасибо, помогло!</div>
+    </div>
+    <div class="comment" data-id="109">
+        <span class="author">Павел</span>
+        <div class="text">Не за что, обращайтесь.</div>
+    </div>
+    <div class="comment" data-id="110">
+        <span class="author">Татьяна</span>
+        <div class="text">Тема закрыта.</div>
+    </div>
+    <!-- Битый блок: нет data-id, парсер должен его пропустить -->
+    <div class="comment">
+        <span class="author">Бот</span>
+        <div class="text">Я не должен попасть в результаты.</div>
+    </div>
+</body>
+</html>
