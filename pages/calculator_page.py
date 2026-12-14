@@ -16,6 +16,8 @@ class CalculatorPage:
 
     def open(self):
         self.driver.get(self.URL)
+        wait = WebDriverWait(self.driver, 15)
+        wait.until(EC.presence_of_element_located(self._INPUT_A))
 
     def enter_first_number(self, value):
         el = self.driver.find_element(*self._INPUT_A)
